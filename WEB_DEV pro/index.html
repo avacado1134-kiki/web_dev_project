@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title> #💌 </title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- Cute font (optional) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="icon" type="image/jpg" href="/logo-title.jpg"> 
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;600&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <!-- Floating hearts container (hearts will be added by JS) -->
+  <div id="hearts-container"></div>
+
+  <!-- ------------- GATE SCREEN ------------- -->
+  <section id="gate-screen" class="center full-screen">
+    <div class="gate-card">
+      <h1>Answer to Enter 💭</h1>
+      <!-- ✏ Change this question and answer in JS -->
+      <p class="question">Q: What is the date we had our first kiss💋?</p>
+
+      <input id="answer-input" type="password" placeholder="Type your answer…" autocomplete="off" />
+
+      <button id="submit-answer" class="primary-btn">Enter</button>
+
+      <p id="error-message"></p>
+    </div>
+  </section>
+
+  <!-- ------------- ENVELOPE SCREEN ------------- -->
+  <section id="envelope-screen" class="center full-screen hidden">
+    <div class="envelope-wrapper">
+      <div class="envelope">
+        <div class="envelope-flap"></div>
+        <div class="envelope-body"></div>
+        <div class="envelope-card">
+          <p class="envelope-text">
+            A letter for my <br />
+            <span>Sweet Heart 💗</span>
+          </p>
+        </div>
+      </div>
+
+      <button id="open-letter-btn" class="primary-btn">Open the letter ✨</button>
+      <p class="hint-text">Tap to open… I wrote something just for you.</p>
+    </div>
+  </section>
+
+  <!-- ------------- LETTER SCREEN ------------- -->
+  <section id="letter-screen" class="center full-screen hidden">
+    <div class="letter-card">
+      <h1 class="letter-title">Dear My Meetha Dil💓, 💌</h1>
+
+      <!-- Typing text will appear here via JS -->
+      <div class="letter-body"></div>
+
+      <!-- Photos section -->
+      <div class="photo-strip">
+        <!-- ✏ Replace src with your real photos or local files -->
+        <img src="public/m5.jpg" alt="Memory 1" />
+        <img src="public/m3.jpg" alt="Memory 2" />  
+        <img src="public/m2.jpg" alt="Memory 3" />
+        <img src="public/m4.png" alt="Memory 4">
+        <img src="public/m1.png" alt="Memory 5"></img>
+      </div>
+
+      <div class="letter-footer">
+        <p>With all my love,</p>
+        <p class="signature">— KIKI✨</p>
+      </div>
+
+      <!-- Surprise card (hidden at first) -->
+      <div id="surprise-card" class="surprise hidden">
+        <h2>Surprise! 🎉</h2>
+        <p>
+          This is not just a website.
+          It’s a small reminder that you’re stuck with me forever and ever. 😼💗
+        </p>
+      </div>
+    </div>
+  </section>
+
+</body>
+
+</html>
